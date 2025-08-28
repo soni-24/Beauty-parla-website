@@ -9,84 +9,96 @@
 </head>
 
 <body>
-  <header>
-    <a href="index.html"><img src="Images/Logo-Zariin-for-Web.webp" alt="logo"></a>
-    <nav class="nav-bar">
-      <ul>
-        <li><a href="contact.html">Register</a></li>
-        <li><a href="New.html">NewArrival</a></li>
-        <li><a href="gift.html">Gifting</a></li>
-        <li><a href="Zodiac.html">Zodiac</a></li>
-        <li><a href="wedding.html">Wedding</a></li>
+   <header>
+        <a href="index.html">
+            <img src="images/Logo-Zariin-for-Web.webp" alt="logo">
+        </a>
+        <nav class="nav-bar">
+            <ul>
+              
+                <li><a href="New.html">NewArrival</a></li>
+                <li><a href="gift.html">Gifting</a></li>
+                <li><a href="Zodiac.html">Zodiac</a></li>
+                <li><a href="wedding.html">Wedding</a></li>
+            </ul>
+        </nav>
+    </header><br><br>
 
-      </ul>
-    </nav>
-  </header><br><br>
   <div class="contact">
-    <h1>Register</h1><br>
+    <h1>Register</h1>
     <form onsubmit="return data()" action="index.html" method="GET">
-      <input type="text" placeholder="Enter your email" id="n1"><br>
-      <input type="password" placeholder="Enter password" id="n2"><br>
+      <input type="text" placeholder="Enter your email" id="n1">
+      <input type="password" placeholder="Enter password" id="n2">
+      <span class="toggle-password" onclick="togglePassword()">👁 Show Password</span>
       <button type="submit">Register</button>
     </form>
   </div>
+ <footer>
+        <div class="footer-container">
+            <!-- Tagline -->
+            <h1><strong># W e a r J e w e l s E v e r y d a y</strong></h1>
 
-  <footer>
-    <div class="capitalize">
-      <h1><strong># W e a r J e w e l s E v e r y d a y</strong></h1><br>
-      <div class="checked">
-        <h2>About</h2><br>
-        <p>Designers & Team</p><br>
-        <p>Zariin Core Values</p><br>
-        <p>Real Women by Zariin</p><br>
-        <p>Zariin Supports</p><br>
-        <p>Celebrities</p><br>
-        <h2>SHOP WITH US</h2><br>
-        <p>Wholesale Information</p><br>
-        <p>Book an Appointment</p><br>
-        <p>Track your order</p><br>
-        <p>Terms & Conditions</p><br>
-        <p>Shipping & Returns</p><br>
-        <h2>INFORMATION</h2><br>
-        <p>Privacy Policy</p><br>
-        <p>Necklace</p><br>
-        <p>Refund Policy</p><br>
-        <p>Contact Us</p><br>
-        <p>FAQs</p><br>
-        <h2>POPULAR CATEGORIES</h2><br>
-        <p>Earrings</p><br>
-        <p>Rings</p><br>
-        <p>Bracelets & Cuffs</p><br>
-        <p>Jewellery Sets</p><br>
-      </div>
-      <div class="dark">
-        <h2>JOIN US ON SOCIALS</h2><br>
-        <a href="https://www.facebook.com/zariinjewelry"><img src="Images/facebook.png" alt="facebook link"
-            width="52px"></a>
-        <a href="https://www.instagram.com/zariinjewelry/"><img src="Images/instagram.png" alt="Instagram link"
-            width="55px"></a>
-        <a href="https://in.pinterest.com/zariinjewelry/"><img src="Images/printest.jpg" alt="printest link"
-            width="62"></a><br><br>
-        <p>For Queries on your order, Checking order status or for Returns/</p><br>
-        <p>Exchange Email at orders@zariin.com</p><br>
-        <img src="Images/my chose.png" alt="bird logo" width="120px">
-        <p>info@zariin.com</p><br>
-        <p>
-          +91 9717761833</p><br>
-        <p>MON - SAT | 10:00 AM - 6:00 PM (IST)</p><br>
-        <p>C-18, 2nd Floor, Vasant Vihar, Block C, New Delhi - 110057</p><br>
-        <img src="Images/my_heart-removebg-preview.png" alt="heart logo" width="120px"><br>
-        <p>Heirlooms Jewellery | Tattva Elements Jewellery | Shiny Disco Balls | Healing Crystal Jewellery | Chakra
-          Jewellery | Photo Locket |</p><br>
-        <p>
-          Birthstone Jewelry | Bridal Jewellery | Mangalsutra Jewellery | Jewellery Gift Boxes | Gifts For Baby | Gifts
-          For Mom | Gift for Teens</p><br><br>
-        <p><small>All Rights Reserved © Copyright 2025</small></p>
+            <div class="footer-content">
+                <!-- About Section -->
+                <div class="footer-column">
+                    <h2>About</h2>
+                    <p>Designers & Team</p>
+                    <p>Zariin Core Values</p>
+                    <p>Real Women by Zariin</p>
+                    <p>Zariin Supports</p>
+                    <p>Celebrities</p>
+                </div>
 
-      </div>
- 
-    </div>
-  </footer>
+                <!-- Shop Section -->
+                <div class="footer-column">
+                    <h2>Shop With Us</h2>
+                    <p>Wholesale Information</p>
+                    <p>Book an Appointment</p>
+                    <p>Track your order</p>
+                    <p>Terms & Conditions</p>
+                    <p>Shipping & Returns</p>
+                </div>
+
+                <!-- Info Section -->
+                <div class="footer-column">
+                    <h2>Information</h2>
+                    <p>Privacy Policy</p>
+                    <p>Necklace</p>
+                    <p>Refund Policy</p>
+                    <p>Contact Us</p>
+                    <p>FAQs</p>
+                </div>
+
+                <!-- Popular Section -->
+                <div class="footer-column">
+                    <h2>Popular Categories</h2>
+                    <p>Earrings</p>
+                    <p>Rings</p>
+                    <p>Bracelets & Cuffs</p>
+                    <p>Jewellery Sets</p>
+                </div>
+            </div>
+
+            <!-- Socials & Contact -->
+            <div class="footer-bottom">
+                <h2>Join Us On Socials</h2>
+                <div class="social-icons">
+                    <a href="https://www.facebook.com/zariinjewelry"><img src="images/facebook.png" alt="Facebook"></a>
+                    <a href="https://www.instagram.com/zariinjewelry/"><img src=images/instagram.png
+                            alt="Instagram"></a>
+                    <a href="https://in.pinterest.com/zariinjewelry/"><img src="images/printest.jpg" alt="Pinterest"></a>
+                </div>
+
+                <p>For Queries: orders@zariin.com</p>
+                <p>+91 9717761833 | MON - SAT | 10 AM - 6 PM (IST)</p>
+                <p>C-18, 2nd Floor, Vasant Vihar, Block C, New Delhi - 110057</p>
+
+                <p class="rights">All Rights Reserved © 2025</p>
+            </div>
+        </div>
+    </footer>
+
+
   <script src="script.js"></script>
 </body>
 

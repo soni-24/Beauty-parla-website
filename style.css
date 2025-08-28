@@ -2,35 +2,36 @@
    margin: 0;
    padding: 0;
    box-sizing: border-box;
+   font-family: 'Arial', sans-serif;
 }
 
 body {
-   font-family: 'Arial', sans-serif;
    line-height: 1.6;
    background-color: #f4f4f4;
    color: #333;
 }
 
-
-
+/* ================= Header ================= */
 header {
    display: flex;
    justify-content: space-between;
    align-items: center;
-   padding: 10px 20px;
+   padding: 15px 30px;
    background-color: #fff;
+   box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+   position: sticky;
+   top: 0;
+   z-index: 1000;
 }
 
 header a img {
-   height: 50px;
+   height: 55px;
 }
 
 .nav-bar ul {
    list-style: none;
    display: flex;
-   gap: 20px;
-   padding: 0;
-   margin: 0;
+   gap: 25px;
 }
 
 .nav-bar ul li a {
@@ -38,224 +39,280 @@ header a img {
    color: #333;
    font-size: 16px;
    font-weight: bold;
-   padding: 10px 15px;
+   padding: 8px 15px;
    border-radius: 5px;
+   transition: all 0.3s ease;
 }
 
 .nav-bar ul li a:hover {
-   background-color: #f4f4f4;
+   background-color: #eee;
+   color: #000;
+}
+
+/* ================= Product Section ================= */
+.product {
+   display: grid;
+   grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); /* ✅ 5 cards in a row if space allows */
+   gap: 20px;
+   margin: 30px auto;
+   max-width: 1200px;
 }
 
 .product img {
-   width: 250px;
-}
-
-.product button:hover {
-   background-color: rgb(56, 56, 54);
-
-}
-
-.product button {
-   padding: 10px;
-   background-color: black;
-   color: rgb(235, 230, 230);
-   border-radius: 10px;
-   display: grid;
+   width: 100%;
+   max-width: 220px;   /* ✅ छोटा किया image */
+   border-radius: 8px;
+   margin: 0 auto;
+   transition: transform 0.3s ease;
    display: block;
-   margin: auto;
+}
 
-
+.product img:hover {
+   transform: scale(1.05);
 }
 
 .product p {
    text-align: center;
-   color: rgb(82, 77, 77);
-
+   color: #444;
+   margin-top: 8px;
 }
 
+.product button {
+   padding: 8px 16px;
+   background-color: black;
+   color: #fff;
+   border-radius: 8px;
+   border: none;
+   cursor: pointer;
+   display: block;
+   margin: 8px auto;
+   font-size: 16px;
+   transition: background 0.3s ease;
+}
+
+.product button:hover {
+   background-color: #333;
+}
+
+/* ================= Categories ================= */
+.container {
+   display: grid;
+   grid-template-columns: repeat(6, 1fr);   /* ✅ hamesha 6 image ek line me */
+   gap: 20px;
+   margin: 40px auto;
+   max-width: 1200px;
+   text-align: center;
+}
+
+.container div {
+   background: #fff;
+   border-radius: 12px;
+   padding: 22px;
+   box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+   transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.container div:hover {
+   transform: translateY(-5px);
+   box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
+
+.container img {
+   width: 100%;
+   max-width: 120px;   /* ✅ neatly fit hoga */
+   border-radius: 10px;
+   margin: 0 auto 10px auto;
+   display: block;
+   transition: transform 0.3s ease;
+}
+
+.container img:hover {
+   transform: scale(1.1);
+}
+
+.container p {
+   font-size: 14px;
+   font-weight: bold;
+   color: #333;
+   margin-top: 8px;
+}
+
+
+/* ================= Content ================= */
 h1 {
    text-align: center;
-   color: rgb(20, 20, 18);
+   color: #111;
+   margin: 20px 0;
 }
-
-
 
 .content {
-   margin: 100px;
-
-}
-
-.conatiner {
    display: flex;
-   gap: 50px;
-
+   justify-content: center;
+   gap: 20px;
+   margin: 50px auto;
+   flex-wrap: wrap;
 }
 
-.conatiner p {
+.content img {
+   max-width: 100%;
+   border-radius: 8px;
+}
+
+/* ================= Categories ================= */
+.container {
+   display: flex;
+   justify-content: center;
+   gap: 40px;
+   flex-wrap: wrap;
+   margin: 40px auto;
+}
+
+.container div {
    text-align: center;
 }
 
+.container img {
+   width: 180px;
+   border-radius: 10px;
+   transition: transform 0.3s ease;
+}
+
+.container img:hover {
+   transform: scale(1.08);
+}
+
+/* ================= Marquee ================= */
 .marquee {
    background-color: white;
+   padding: 10px;
 }
 
-.product {
-   display: flex;
-   gap: 40px;
-
-
+.marquee img {
+   width: 150px;
+   margin: 0 20px;
+   vertical-align: middle;
+   border-radius: 6px;
 }
 
+/* ================= Resize Box ================= */
 .resize {
-   background-color: rgb(17, 17, 17);
-   padding: 20px;
-
+   background-color: #111;
+   padding: 40px 20px;
+   text-align: center;
+   color: white;
 }
 
 .resize img {
+   margin: 20px auto;
    display: block;
-   margin: auto;
+   max-width: 150px;
 }
 
-.resize p {
-   text-align: center;
-   color: azure;
-
-}
-
-.resize h3 {
-   text-align: center;
-   color: azure;
-}
-
-.resize h4 {
-   text-align: center;
-   color: azure;
-}
-
+/* ================= Contrast More ================= */
 .contrast-more {
-   padding: 100px;
-   text-align: justify;
-}
-
-.contrast-more p {
-   color: rgb(84, 85, 85);
-   letter-spacing: 2px;
-   text-align: justify;
-}
-
-.contrast-more h3 {
-   color: rgb(69, 70, 70);
-
+   padding: 50px;
+   background: #fafafa;
+   border-radius: 10px;
+   margin: 40px auto;
+   max-width: 1000px;
 }
 
 .contrast-more summary {
    text-decoration: underline;
-   padding: 4px;
-   background-color: rgb(236, 232, 232);
-}
-
-.capitalize {
-   background-color: rgb(17, 17, 17);
-   padding: 50px;
-
-}
-
-.capitalize h1 {
-   color: azure;
-   text-align: center;
-}
-
-.capitalize h2 {
-   color: azure;
-
-}
-
-.capitalize p {
-   color: azure;
-}
-
-.checked {
-   column-count: 4;
-   column-gap: 20px;
-}
-
-.dark {
-   text-align: center;
-}
-
-.dark img {
-   text-align: center;
-   margin-right: 20px;
+   padding: 10px;
+   background-color: #bdbaba;
    cursor: pointer;
+   font-weight: bold;
+   text-align: center;   /* ✅ Centered summary */
+   border-radius: 5px;
 }
 
-.sidebar {
-   color: rgb(100, 98, 98);
-   column-count: 2;
-   margin-right: 1020px;
-   padding: 15px;
-
+.contrast-more summary:hover {
+   background-color: #ddd;
 }
 
-.sidebar input {
-   column-count: 2;
-   column-gap: 20px;
-   padding: 8px;
-   margin: 2px;
+.contrast-more p {
+   color: #555;
+   letter-spacing: 1px;
+   text-align: justify;
+   margin: 10px 0;
 }
 
-.sidebar summary:hover {
-   text-decoration: underline;
+/* ================= Footer ================= */
+footer {
+  background: #111;
+  color: white;
+  padding: 20px 10px;   /* padding chhoti kar di */
+  margin-top: 50px;
+  font-family: Arial, sans-serif;
 }
+
+footer h1 {
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 22px;
+  color: #f4f4f4;
+  letter-spacing: 2px;
+}
+
+.footer-content {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 30px;
+  margin-bottom: 40px;
+  text-align: center;
+}
+
+.footer-column h2 {
+  margin-bottom: 15px;
+  font-size: 18px;
+  color: #ffcc70;
+  text-transform: uppercase;
+}
+
+.footer-column p {
+  margin: 6px 0;
+  color: #ccc;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.footer-column p:hover {
+  color: #fff;
+}
+
+.footer-bottom {
+  text-align: center;
+}
+
+.social-icons {
+  margin: 15px 0;
+}
+
+.social-icons a img {
+  width: 40px;
+  margin: 0 10px;
+  transition: transform 0.3s ease;
+}
+
+.social-icons a img:hover {
+  transform: scale(1.2);
+}
+
+.rights {
+  margin-top: 20px;
+  font-size: 13px;
+  color: #888;
+}
+
+
 
 
 .second-color p {
    display: inline-block;
 }
 
-.marker img {
-   width: 250px;
-   background-color: black;
-   border-radius: 20px;
-   cursor: pointer;
 
-
-
-}
-
-.marker button:hover {
-   background-color: rgb(56, 56, 54);
-}
-
-.marker p {
-   text-align: center;
-   color: rgb(82, 77, 77);
-
-}
-
-.marker button {
-   padding: 10px;
-   background-color: black;
-   color: rgb(235, 230, 230);
-   border-radius: 20px;
-}
-
-.marker {
-   display: flex;
-   gap: 40px;
-   text-align: center;
-}
-
-.marker p:hover {
-   text-align: center;
-   color: rgb(82, 77, 77);
-   text-decoration: underline;
-}
-
-.marker img:hover {
-   transform: translateY(-5px);
-}
 
 .starting {
    display: flex;
@@ -342,44 +399,77 @@ h1 {
    transform: translateY(-5px);
 }
 
+
 .contact {
-   margin: 100px;
-   padding: 200px;
-   background-image: url(Images/image/unnamed.jpg);
-}
+    background-color:rgb(173, 172, 169);
+   border-radius: 15px;
+      padding: 40px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+      text-align: center;
+      width: 400px;
+      backdrop-filter: blur(10px);
+      margin: auto;
+    }
 
-.contact input {
-   display: flex;
-   padding: 10px;
-   margin: 10px;
-   border-radius: 10px;
-   font-size: 30px;
-   display: block;
-   margin: auto;
+    .contact h1 {
+      color: rgb(31, 29, 29);
+      margin-bottom: 20px;
+      font-size: 2rem;
+      letter-spacing: 2px;
+    }
 
+    .contact input {
+      width: 100%;
+      padding: 12px;
+      margin: 12px 0;
+      border-radius: 8px;
+      border: none;
+      outline: none;
+      font-size: 16px;
+      transition: all 0.3s;
+    }
 
-}
+    .contact input:focus {
+      transform: scale(1.02);
+      box-shadow: 0 0 8px rgba(255,255,255,0.6);
+    }
 
-.contact input:hover {
-   transform: translateY(-2px);
-}
+    .contact button {
+      width: 100%;
+      padding: 12px;
+      margin-top: 15px;
+      border-radius: 8px;
+      border: none;
+      font-size: 18px;
+      background: linear-gradient(45deg, #000, #444);
+      color: white;
+      cursor: pointer;
+      transition: all 0.3s;
+    }
 
-.contact button {
-   padding: 15px;
-   margin: 20px;
-   border-radius: 10px;
-   background-color: rgb(29, 28, 28);
-   color: rgb(248, 252, 252);
-   font-size: 20px;
-   display: block;
-   margin: auto;
+    .contact button:hover {
+      background: linear-gradient(45deg, #444, #000);
+      transform: translateY(-2px);
+    }
 
-}
+    .toggle-password {
+      font-size: 14px;
+      color: #fff;
+      cursor: pointer;
+      display: block;
+      margin-top: -5px;
+      text-align: right;
+    }
 
-.contact button:hover {
-   transform: translateY(-2px);
-}
-
+    @media (max-width: 480px) {
+      .contact {
+        width: 90%;
+        padding: 25px;
+      }
+      .contact h1 {
+        font-size: 1.5rem;
+      }
+    }
 .content {
    display: flex;
    justify-content: center;
@@ -418,21 +508,22 @@ h1 {
       width: 100px;
    }
 
-   .sidebar {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      width: 100%;
-      max-width: none;
-      align-items: center;
-      text-align: center;
-   }
+  
 
-   .marker {
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-   }
+ /* Marker */
+.marker {
+  width: 30px;
+  height: 30px;
+  background-color: #ff6b6b; /* red-pink */
+  border-radius: 50%;
+  transition: transform 0.3s ease, background 0.3s ease;
+  cursor: pointer;
+}
+
+.marker:hover {
+  transform: scale(1.2);
+  background: linear-gradient(135deg, #ff6b6b, #feca57); /* gradient */
+}
   
 
    .product {
@@ -472,22 +563,291 @@ h1 {
       padding: 10px;
    }
 
-   .starting {
-      display: flex;
-      overflow-x: auto;
-      width: 100%;
-      margin-top: 15px;
-   }
+   /* Starting */
+.starting {
+  padding: 12px 25px;
+  color: white;
+  font-weight: bold;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
 
-   .tringle {
-      display: flex;
-      overflow-x: auto;
-      width: 100%;
-      margin-top: 15px;
-   }
+.starting:hover {
+  background: linear-gradient(135deg, #48dbfb, #1dd1a1); /* blue-green */
+  transform: translateY(-3px);
+}
 
+  /* Triangle */
+.triangle {
+  width: 0;
+  height: 0;
+  border-left: 20px solid transparent;
+  border-right: 20px solid transparent;
+  border-bottom: 35px solid #5f27cd; /* purple */
+  cursor: pointer;
+  transition: border-bottom-color 0.3s ease, transform 0.3s ease;
+}
+
+.triangle:hover {
+  border-bottom-color: #341f97; /* darker purple */
+  transform: rotate(10deg) scale(1.1);
+}
    .checked {
       column-count: 2;
    }
 
+}
+
+
+
+/* ================= Responsive Media Queries ================= */
+@media (max-width: 1024px) {
+   .product {
+      grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+   }
+   .container {
+      grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+   }
+}
+
+@media (max-width: 768px) {
+   header {
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      padding: 10px;
+   }
+
+   .nav-bar ul {
+      flex-direction: column;
+      gap: 10px;
+      margin-top: 10px;
+   }
+
+   .product {
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 15px;
+   }
+
+   .container {
+      grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+      gap: 15px;
+   }
+
+   .footer-content {
+      grid-template-columns: 1fr;
+      gap: 20px;
+   }
+
+   .contact {
+      width: 90%;
+      padding: 25px;
+   }
+}
+
+@media (max-width: 480px) {
+   .contact {
+      width: 95%;
+      padding: 20px;
+   }
+   .contact input,
+   .contact button {
+      font-size: 14px;
+      padding: 10px;
+   }
+   .marquee img {
+      width: 100px;
+      margin: 0 10px;
+   }
+   .content img {
+      max-width: 90%;
+   }
+}
+
+/* ================= Extra Responsive Fixes for All Pages ================= */
+
+/* Tablets */
+@media (max-width: 1024px) {
+   /* Product Grids */
+   .giftpage .product,
+   .newarrival .product,
+   .wedding .product,
+   .zodiac .product {
+      grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+      gap: 15px;
+   }
+
+   /* Images */
+   .giftpage img,
+   .newarrival img,
+   .wedding img,
+   .zodiac img {
+      max-width: 100%;
+      height: auto;
+   }
+}
+
+/* Mobiles */
+@media (max-width: 768px) {
+   /* Sections Stack */
+   .giftpage,
+   .newarrival,
+   .wedding,
+   .zodiac {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 10px;
+   }
+
+   /* Product Grid → Single Column */
+   .giftpage .product,
+   .newarrival .product,
+   .wedding .product,
+   .zodiac .product {
+      grid-template-columns: 1fr;
+      gap: 20px;
+      width: 100%;
+   }
+
+   /* Text Center */
+   .giftpage p,
+   .newarrival p,
+   .wedding p,
+   .zodiac p {
+      text-align: center;
+      font-size: 14px;
+   }
+
+   /* Buttons */
+   .giftpage button,
+   .newarrival button,
+   .wedding button,
+   .zodiac button {
+      font-size: 14px;
+      padding: 8px 12px;
+   }
+
+   /* Images Auto Scale */
+   .giftpage img,
+   .newarrival img,
+   .wedding img,
+   .zodiac img {
+      width: 100%;
+      max-width: 280px;
+      height: auto;
+   }
+}
+
+/* Small Mobiles */
+@media (max-width: 480px) {
+   /* Compact Layout */
+   .giftpage .product,
+   .newarrival .product,
+   .wedding .product,
+   .zodiac .product {
+      grid-template-columns: 1fr;
+      gap: 15px;
+   }
+
+   /* Text Small */
+   .giftpage p,
+   .newarrival p,
+   .wedding p,
+   .zodiac p {
+      font-size: 12px;
+   }
+
+   .giftpage button,
+   .newarrival button,
+   .wedding button,
+   .zodiac button {
+      font-size: 12px;
+      padding: 6px 10px;
+   }
+
+   /* Images Fit */
+   .giftpage img,
+   .newarrival img,
+   .wedding img,
+   .zodiac img {
+      max-width: 220px;
+   }
+}
+
+
+/* ================= Ultimate Responsive Fix ================= */
+
+/* Tablets (768px – 1024px) */
+@media (max-width: 1024px) {
+   .marker,
+   .starting,
+   .tringle {
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+   }
+
+   .marker img,
+   .starting img,
+   .tringle img {
+      max-width: 45%;   /* 2 items in a row */
+      height: auto;
+   }
+}
+
+/* Mobiles (up to 768px) */
+@media (max-width: 768px) {
+   .marker,
+   .starting,
+   .tringle {
+      flex-direction: column;
+      align-items: center;
+      gap: 20px;
+   }
+
+   .marker img,
+   .starting img,
+   .tringle img {
+      max-width: 90%;   /* Full width in mobile */
+      height: auto;
+   }
+
+   .marker p,
+   .starting p,
+   .tringle p {
+      text-align: center;
+      font-size: 14px;
+   }
+
+   .marker button,
+   .starting button,
+   .tringle button {
+      font-size: 14px;
+      padding: 8px 12px;
+   }
+}
+
+/* Small Mobiles (up to 480px) */
+@media (max-width: 480px) {
+   .marker img,
+   .starting img,
+   .tringle img {
+      max-width: 100%;   /* Fit container width */
+      height: auto;
+   }
+
+   .marker button,
+   .starting button,
+   .tringle button {
+      font-size: 12px;
+      padding: 6px 10px;
+   }
+
+   .marker p,
+   .starting p,
+   .tringle p {
+      font-size: 12px;
+   }
 }
