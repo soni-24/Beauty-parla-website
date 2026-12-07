@@ -13,13 +13,21 @@
         <a href="index.html">
             <img src="images/Logo-Zariin-for-Web.webp" alt="logo">
         </a>
-        <nav class="nav-bar">
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation" aria-label="Open navigation">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        <nav class="nav-bar" id="primary-navigation" aria-label="Main navigation">
             <ul>
+                <li class="mobile-nav-only"><a href="index.html">Home</a></li>
                
                 <li><a href="New.html">NewArrival</a></li>
                 <li><a href="gift.html">Gifting</a></li>
                 <li><a href="Zodiac.html">Zodiac</a></li>
                 <li><a href="wedding.html">Wedding</a></li>
+                <li class="mobile-nav-only"><a href="contact.html">Register</a></li>
+                <li class="mobile-nav-only"><a href="footer-info.html">More Information</a></li>
             </ul>
         </nav>
     </header>
@@ -77,7 +85,6 @@
                 <p class="rating">⭐⭐⭐⭐ [48]</p>
                 <button>Add to Cart</button>
             </div>
-
         </div>
 
     </main>
@@ -137,6 +144,7 @@
                 <p class="rating">⭐⭐⭐⭐ [49]</p>
                 <button>Add to Cart</button>
             </div>
+
         </div>
     </main>
 
@@ -147,7 +155,7 @@
     <h1>SHOP BY CATEGORIES</h1>
 
     <br>
-    <div class="container">
+    <div class="container" id="shop-categories">
         <div>
             <img src="images/Bracelet-Normal_1.avif" alt="image1">
             <p>Bracelets</p>
@@ -380,6 +388,8 @@
     </footer>
 
 
+    <script src="components.js"></script>
+    <script src="script.js"></script>
 </body>
 
 </html>
